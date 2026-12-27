@@ -1098,8 +1098,6 @@ async def admin_stats(callback: CallbackQuery):
         f"💰 Hisoblangan komissiya: {money(commission)}"
     )
 
-    await callback.answer()
-
 
 # ==========================================================
 # 24. ADMIN BUYRUQLARI
@@ -1150,4 +1148,4 @@ async def main():
 
 
 if __name__ == "__main__":
-    asyncio.r(main())
+    asyncio.run(main())
