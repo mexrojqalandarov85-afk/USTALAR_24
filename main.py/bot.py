@@ -1146,7 +1146,7 @@ async def main():
         await dp.start_polling(bot)
     finally:
         await bot.session.close()
-        db.close()un
+        db.close()
 
 
 if __name__ == "__main__":
